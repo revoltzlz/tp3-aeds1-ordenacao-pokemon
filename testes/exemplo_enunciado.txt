@@ -1,0 +1,11 @@
+10
+1 Bulbasaur Planta 40
+4 Charmander Fogo 50
+7 Squirtle Agua 30
+25 Pikachu Eletrico 60
+16 Pidgey Voador 20
+133 Eevee Normal 45
+143 Snorlax Normal 80
+10 Caterpie Inseto 15
+13 Weedle Inseto 15
+19 Rattata Normal 25

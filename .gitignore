@@ -1,0 +1,10 @@
+# arquivos gerados pela compilacao
+*.o
+tp3
+tp3.exe
+
+# saidas do programa
+saida*.txt
+
+# zip da entrega
+*.zip

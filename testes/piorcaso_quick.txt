@@ -1,0 +1,13 @@
+10
+22 Fearow Voador 8
+54 Psyduck Agua 4
+70 Weepinbell Planta 6
+41 Zubat Voador 9
+113 Chansey Normal 10
+20 Raticate Normal 5
+13 Weedle Inseto 7
+138 Omanyte Pedra 2
+88 Grimer Veneno 3
+37 Vulpix Fogo 10
+
+// comparações 69 trocas 9 pivo (i + j) / 2
